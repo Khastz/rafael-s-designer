@@ -1,0 +1,24 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#0b1020;color:#fff}
+header{padding:22px 6%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:26px;font-weight:900}.logo span{color:#ffc400}
+.whats{color:#25d366;text-decoration:none;font-weight:700;border:2px solid #25d366;padding:10px 18px;border-radius:30px}
+.hero{text-align:center;padding:50px 6% 30px;background:radial-gradient(circle at 50% 0,#1b2a5e,#0b1020 65%)}
+.hero h1{font-size:clamp(34px,6vw,64px);line-height:1.05;font-weight:900}
+.hero h1 span{color:#ffc400}
+.hero p{margin:18px auto 0;max-width:640px;color:#c9d2f2;font-size:19px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px;padding:40px 6%;max-width:1300px;margin:auto}
+.card{background:#141b36;border-radius:22px;overflow:hidden;border:1px solid #26315e;transition:.25s}
+.card:hover{transform:translateY(-6px);border-color:#ffc400}
+.card img{width:100%;aspect-ratio:1280/769;object-fit:cover;display:block}
+.card .body{padding:24px}
+.card h2{font-size:26px;margin-bottom:8px}
+.card p{color:#c9d2f2;line-height:1.5;min-height:72px}
+.price{font-size:15px;color:#9fb0e8;margin:14px 0 4px}
+.price b{font-size:34px;color:#ffc400}
+.btn{display:block;text-align:center;background:#ffc400;color:#111;font-weight:900;font-size:18px;padding:16px;border-radius:14px;text-decoration:none;margin-top:14px}
+.btn:hover{background:#ffd84d}
+.trust{text-align:center;padding:10px 6% 50px;color:#c9d2f2}
+.trust b{color:#fff}
+footer{text-align:center;padding:28px 6%;border-top:1px solid #26315e;color:#8fa0d8}
+footer a{color:#25d366;text-decoration:none;font-weight:700}
